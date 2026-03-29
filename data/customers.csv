@@ -1,0 +1,101 @@
+customer_id,customer_name,city,signup_date
+1,Customer_1,Phuket,2023-12-13
+2,Customer_2,Chiang Mai,2023-04-11
+3,Customer_3,Bangkok,2023-11-24
+4,Customer_4,Phuket,2023-07-11
+5,Customer_5,Chiang Mai,2023-09-09
+6,Customer_6,Phuket,2023-02-16
+7,Customer_7,Bangkok,2023-06-12
+8,Customer_8,Chiang Mai,2023-03-31
+9,Customer_9,Chiang Mai,2023-12-30
+10,Customer_10,Bangkok,2023-03-29
+11,Customer_11,Bangkok,2023-07-17
+12,Customer_12,Phuket,2023-03-12
+13,Customer_13,Phuket,2023-02-09
+14,Customer_14,Phuket,2023-12-12
+15,Customer_15,Phuket,2023-12-12
+16,Customer_16,Bangkok,2023-02-19
+17,Customer_17,Phuket,2023-01-21
+18,Customer_18,Chiang Mai,2023-09-13
+19,Customer_19,Bangkok,2023-11-27
+20,Customer_20,Bangkok,2023-10-30
+21,Customer_21,Chiang Mai,2023-11-17
+22,Customer_22,Bangkok,2023-08-25
+23,Customer_23,Bangkok,2023-07-20
+24,Customer_24,Bangkok,2023-11-22
+25,Customer_25,Bangkok,2023-12-30
+26,Customer_26,Chiang Mai,2023-03-24
+27,Customer_27,Chiang Mai,2023-08-22
+28,Customer_28,Chiang Mai,2023-09-27
+29,Customer_29,Phuket,2023-01-10
+30,Customer_30,Bangkok,2023-10-08
+31,Customer_31,Chiang Mai,2023-12-15
+32,Customer_32,Phuket,2023-05-21
+33,Customer_33,Phuket,2023-05-21
+34,Customer_34,Phuket,2023-01-24
+35,Customer_35,Bangkok,2023-01-23
+36,Customer_36,Bangkok,2023-11-10
+37,Customer_37,Phuket,2023-02-06
+38,Customer_38,Bangkok,2023-11-08
+39,Customer_39,Bangkok,2023-08-15
+40,Customer_40,Bangkok,2023-01-08
+41,Customer_41,Chiang Mai,2023-03-01
+42,Customer_42,Phuket,2023-11-11
+43,Customer_43,Bangkok,2023-11-01
+44,Customer_44,Phuket,2023-10-08
+45,Customer_45,Chiang Mai,2023-11-29
+46,Customer_46,Phuket,2023-12-31
+47,Customer_47,Chiang Mai,2023-08-11
+48,Customer_48,Chiang Mai,2023-09-06
+49,Customer_49,Phuket,2023-08-12
+50,Customer_50,Bangkok,2023-12-11
+51,Customer_51,Chiang Mai,2023-01-16
+52,Customer_52,Phuket,2023-07-14
+53,Customer_53,Bangkok,2023-12-11
+54,Customer_54,Chiang Mai,2023-12-06
+55,Customer_55,Bangkok,2023-04-21
+56,Customer_56,Chiang Mai,2023-11-18
+57,Customer_57,Chiang Mai,2023-11-04
+58,Customer_58,Phuket,2023-09-11
+59,Customer_59,Phuket,2023-02-05
+60,Customer_60,Chiang Mai,2023-09-17
+61,Customer_61,Bangkok,2023-06-04
+62,Customer_62,Phuket,2023-02-18
+63,Customer_63,Bangkok,2023-07-17
+64,Customer_64,Bangkok,2023-05-28
+65,Customer_65,Bangkok,2023-08-28
+66,Customer_66,Phuket,2023-08-28
+67,Customer_67,Bangkok,2023-08-19
+68,Customer_68,Bangkok,2023-11-16
+69,Customer_69,Phuket,2023-08-07
+70,Customer_70,Bangkok,2023-07-25
+71,Customer_71,Bangkok,2023-05-04
+72,Customer_72,Bangkok,2023-12-19
+73,Customer_73,Bangkok,2023-12-14
+74,Customer_74,Bangkok,2023-08-04
+75,Customer_75,Chiang Mai,2023-04-25
+76,Customer_76,Chiang Mai,2023-12-29
+77,Customer_77,Chiang Mai,2023-11-16
+78,Customer_78,Bangkok,2023-02-18
+79,Customer_79,Chiang Mai,2023-09-10
+80,Customer_80,Phuket,2023-05-16
+81,Customer_81,Phuket,2023-05-22
+82,Customer_82,Phuket,2023-08-23
+83,Customer_83,Phuket,2023-01-03
+84,Customer_84,Phuket,2023-07-21
+85,Customer_85,Bangkok,2023-08-13
+86,Customer_86,Bangkok,2023-09-18
+87,Customer_87,Phuket,2023-01-21
+88,Customer_88,Chiang Mai,2023-02-27
+89,Customer_89,Chiang Mai,2023-02-26
+90,Customer_90,Phuket,2023-01-22
+91,Customer_91,Phuket,2023-12-09
+92,Customer_92,Phuket,2023-10-18
+93,Customer_93,Bangkok,2023-08-07
+94,Customer_94,Bangkok,2023-08-27
+95,Customer_95,Bangkok,2023-03-18
+96,Customer_96,Chiang Mai,2023-08-25
+97,Customer_97,Phuket,2023-06-11
+98,Customer_98,Bangkok,2023-08-27
+99,Customer_99,Bangkok,2023-02-15
+100,Customer_100,Phuket,2023-06-11
